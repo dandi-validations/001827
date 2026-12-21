@@ -1,0 +1,230 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-21T20:33:13+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-21T20:33:13+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001827 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001827 --output ./derivatives bash './code/run.sh' '.' '001827' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001827/draft/dandiset.yaml?versionId=9bbUOAIjQVvxkzY.wxZJ40OqTZMAi4Fv'"...
+2026-12-21T20:33:13+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001827 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-16_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-17_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-18_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240530/sub-240530_ses-9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-16_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-17_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-18_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240606/sub-240606_ses-9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-15_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-16_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-17_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-18_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-19_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001827/sub-240613/sub-240613_ses-9_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 60)
+Registered 60 of 60 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001827 (--missing-file-content=stream, -J 8) ===
+2026-12-21 20:33:21,589 [    INFO] Validating 60 files
+2026-12-21 20:33:34,697 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:35,264 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:35,714 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:35,737 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,445 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,469 [    INFO] [1/60] sub-240530/sub-240530_ses-6_ecephys.nwb: 1 issue
+2026-12-21 20:33:36,573 [    INFO] [2/60] sub-240530/sub-240530_ses-9_ecephys.nwb: 1 issue
+2026-12-21 20:33:36,734 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,762 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,814 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,958 [    INFO] [3/60] sub-240530/sub-240530_ses-4_ecephys.nwb: 1 issue
+2026-12-21 20:33:37,108 [    INFO] [4/60] sub-240530/sub-240530_ses-8_ecephys.nwb: 1 issue
+2026-12-21 20:33:37,628 [    INFO] [5/60] sub-240530/sub-240530_ses-12_ecephys.nwb: 1 issue
+2026-12-21 20:33:37,926 [    INFO] [6/60] sub-240530/sub-240530_ses-7_ecephys.nwb: 1 issue
+2026-12-21 20:33:38,080 [    INFO] [7/60] sub-240530/sub-240530_ses-11_ecephys.nwb: 1 issue
+2026-12-21 20:33:38,192 [    INFO] [8/60] sub-240530/sub-240530_ses-1_ecephys.nwb: 1 issue
+2026-12-21 20:33:44,114 [    INFO] [9/60] sub-240530/sub-240530_ses-15_ecephys.nwb: 1 issue
+2026-12-21 20:33:44,274 [    INFO] [10/60] sub-240530/sub-240530_ses-3_ecephys.nwb: 1 issue
+2026-12-21 20:33:46,588 [    INFO] [11/60] sub-240530/sub-240530_ses-2_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,322 [    INFO] [12/60] sub-240530/sub-240530_ses-14_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,339 [    INFO] [13/60] sub-240530/sub-240530_ses-10_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,428 [    INFO] [14/60] sub-240530/sub-240530_ses-5_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,665 [    INFO] [15/60] sub-240530/sub-240530_ses-17_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,674 [    INFO] [16/60] sub-240530/sub-240530_ses-13_ecephys.nwb: 1 issue
+2026-12-21 20:33:48,373 [    INFO] [17/60] sub-240530/sub-240530_ses-18_ecephys.nwb: 1 issue
+2026-12-21 20:33:48,858 [    INFO] [18/60] sub-240530/sub-240530_ses-16_ecephys.nwb: 1 issue
+2026-12-21 20:33:51,233 [    INFO] [19/60] sub-240530/sub-240530_ses-20_ecephys.nwb: 1 issue
+2026-12-21 20:33:51,927 [    INFO] [20/60] sub-240530/sub-240530_ses-19_ecephys.nwb: 1 issue
+2026-12-21 20:33:52,627 [    INFO] [21/60] sub-240613/sub-240613_ses-17_ecephys.nwb: 1 issue
+2026-12-21 20:33:52,822 [    INFO] [22/60] sub-240613/sub-240613_ses-20_ecephys.nwb: 1 issue
+2026-12-21 20:33:52,931 [    INFO] [23/60] sub-240613/sub-240613_ses-5_ecephys.nwb: 1 issue
+2026-12-21 20:33:53,265 [    INFO] [24/60] sub-240613/sub-240613_ses-2_ecephys.nwb: 1 issue
+2026-12-21 20:33:53,471 [    INFO] [25/60] sub-240613/sub-240613_ses-9_ecephys.nwb: 1 issue
+2026-12-21 20:33:53,661 [    INFO] [26/60] sub-240613/sub-240613_ses-1_ecephys.nwb: 1 issue
+2026-12-21 20:33:55,903 [    INFO] [27/60] sub-240613/sub-240613_ses-8_ecephys.nwb: 1 issue
+2026-12-21 20:33:56,633 [    INFO] [28/60] sub-240613/sub-240613_ses-14_ecephys.nwb: 1 issue
+2026-12-21 20:33:57,291 [    INFO] [29/60] sub-240613/sub-240613_ses-4_ecephys.nwb: 1 issue
+2026-12-21 20:33:57,776 [    INFO] [30/60] sub-240613/sub-240613_ses-3_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,049 [    INFO] [31/60] sub-240613/sub-240613_ses-10_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,430 [    INFO] [32/60] sub-240613/sub-240613_ses-15_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,614 [    INFO] [33/60] sub-240613/sub-240613_ses-12_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,977 [    INFO] [34/60] sub-240613/sub-240613_ses-19_ecephys.nwb: 1 issue
+2026-12-21 20:34:00,870 [    INFO] [35/60] sub-240613/sub-240613_ses-7_ecephys.nwb: 1 issue
+2026-12-21 20:34:01,803 [    INFO] [36/60] sub-240613/sub-240613_ses-6_ecephys.nwb: 1 issue
+2026-12-21 20:34:02,407 [    INFO] [37/60] sub-240613/sub-240613_ses-13_ecephys.nwb: 1 issue
+2026-12-21 20:34:02,794 [    INFO] [38/60] sub-240613/sub-240613_ses-11_ecephys.nwb: 1 issue
+2026-12-21 20:34:02,884 [    INFO] [39/60] sub-240613/sub-240613_ses-18_ecephys.nwb: 1 issue
+2026-12-21 20:34:03,502 [    INFO] [40/60] sub-240613/sub-240613_ses-16_ecephys.nwb: 1 issue
+2026-12-21 20:34:03,571 [    INFO] [41/60] sub-240606/sub-240606_ses-14_ecephys.nwb: 1 issue
+2026-12-21 20:34:04,067 [    INFO] [42/60] sub-240606/sub-240606_ses-8_ecephys.nwb: 1 issue
+2026-12-21 20:34:05,749 [    INFO] [43/60] sub-240606/sub-240606_ses-12_ecephys.nwb: 1 issue
+2026-12-21 20:34:06,797 [    INFO] [44/60] sub-240606/sub-240606_ses-13_ecephys.nwb: 1 issue
+2026-12-21 20:34:07,324 [    INFO] [45/60] sub-240606/sub-240606_ses-7_ecephys.nwb: 1 issue
+2026-12-21 20:34:07,620 [    INFO] [46/60] sub-240606/sub-240606_ses-5_ecephys.nwb: 1 issue
+2026-12-21 20:34:08,035 [    INFO] [47/60] sub-240606/sub-240606_ses-1_ecephys.nwb: 1 issue
+2026-12-21 20:34:08,373 [    INFO] [48/60] sub-240606/sub-240606_ses-15_ecephys.nwb: 1 issue
+2026-12-21 20:34:08,942 [    INFO] [49/60] sub-240606/sub-240606_ses-19_ecephys.nwb: 1 issue
+2026-12-21 20:34:09,243 [    INFO] [50/60] sub-240606/sub-240606_ses-3_ecephys.nwb: 1 issue
+2026-12-21 20:34:10,930 [    INFO] [51/60] sub-240606/sub-240606_ses-6_ecephys.nwb: 1 issue
+2026-12-21 20:34:11,674 [    INFO] [52/60] sub-240606/sub-240606_ses-18_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,111 [    INFO] [53/60] sub-240606/sub-240606_ses-20_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,220 [    INFO] [54/60] sub-240606/sub-240606_ses-10_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,666 [    INFO] [55/60] sub-240606/sub-240606_ses-11_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,935 [    INFO] [56/60] sub-240606/sub-240606_ses-17_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,960 [    INFO] [57/60] sub-240606/sub-240606_ses-9_ecephys.nwb: 1 issue
+2026-12-21 20:34:13,147 [    INFO] [58/60] sub-240606/sub-240606_ses-2_ecephys.nwb: 1 issue
+2026-12-21 20:34:14,093 [    INFO] [59/60] sub-240606/sub-240606_ses-4_ecephys.nwb: 1 issue
+2026-12-21 20:34:14,233 [    INFO] [60/60] sub-240606/sub-240606_ses-16_ecephys.nwb: 1 issue
+2026-12-21 20:34:15,577 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 120
+By severity:
+  WARNING: 60
+  INFO: 60
+By validator:
+  dandi: 60
+  nwbinspector: 60
+By standard:
+  DANDI-LAYOUT: 60
+  N/A: 60
+2026-12-21 20:34:15,578 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.33.18Z-3999.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-21 20:34:16,348 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.34.16Z-18602.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001827/001827/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001827/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-21T20:34:19+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001827 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001827 --output ./derivatives bash './code/run.sh' '.' '001827' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001827/draft/dandiset.yaml?versionId=9bbUOAIjQVvxkzY.wxZJ40OqTZMAi4Fv'
+Log files location: ./logs/duct_
+Wall Clock Time: 66.296 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 1.6 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 346.3 GB
+Memory Peak Percentage: 12.40%
+Memory Average Percentage: 8.70%
+CPU Peak Usage: 527.50%
+Average CPU Usage: 274.03%
+

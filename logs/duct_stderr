@@ -1,0 +1,92 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:33:21,589 [    INFO] Validating 60 files
+2026-12-21 20:33:34,697 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:35,264 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:35,714 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:35,737 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,445 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,469 [    INFO] [1/60] sub-240530/sub-240530_ses-6_ecephys.nwb: 1 issue
+2026-12-21 20:33:36,573 [    INFO] [2/60] sub-240530/sub-240530_ses-9_ecephys.nwb: 1 issue
+2026-12-21 20:33:36,734 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,762 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,814 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:36,958 [    INFO] [3/60] sub-240530/sub-240530_ses-4_ecephys.nwb: 1 issue
+2026-12-21 20:33:37,108 [    INFO] [4/60] sub-240530/sub-240530_ses-8_ecephys.nwb: 1 issue
+2026-12-21 20:33:37,628 [    INFO] [5/60] sub-240530/sub-240530_ses-12_ecephys.nwb: 1 issue
+2026-12-21 20:33:37,926 [    INFO] [6/60] sub-240530/sub-240530_ses-7_ecephys.nwb: 1 issue
+2026-12-21 20:33:38,080 [    INFO] [7/60] sub-240530/sub-240530_ses-11_ecephys.nwb: 1 issue
+2026-12-21 20:33:38,192 [    INFO] [8/60] sub-240530/sub-240530_ses-1_ecephys.nwb: 1 issue
+2026-12-21 20:33:44,114 [    INFO] [9/60] sub-240530/sub-240530_ses-15_ecephys.nwb: 1 issue
+2026-12-21 20:33:44,274 [    INFO] [10/60] sub-240530/sub-240530_ses-3_ecephys.nwb: 1 issue
+2026-12-21 20:33:46,588 [    INFO] [11/60] sub-240530/sub-240530_ses-2_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,322 [    INFO] [12/60] sub-240530/sub-240530_ses-14_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,339 [    INFO] [13/60] sub-240530/sub-240530_ses-10_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,428 [    INFO] [14/60] sub-240530/sub-240530_ses-5_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,665 [    INFO] [15/60] sub-240530/sub-240530_ses-17_ecephys.nwb: 1 issue
+2026-12-21 20:33:47,674 [    INFO] [16/60] sub-240530/sub-240530_ses-13_ecephys.nwb: 1 issue
+2026-12-21 20:33:48,373 [    INFO] [17/60] sub-240530/sub-240530_ses-18_ecephys.nwb: 1 issue
+2026-12-21 20:33:48,858 [    INFO] [18/60] sub-240530/sub-240530_ses-16_ecephys.nwb: 1 issue
+2026-12-21 20:33:51,233 [    INFO] [19/60] sub-240530/sub-240530_ses-20_ecephys.nwb: 1 issue
+2026-12-21 20:33:51,927 [    INFO] [20/60] sub-240530/sub-240530_ses-19_ecephys.nwb: 1 issue
+2026-12-21 20:33:52,627 [    INFO] [21/60] sub-240613/sub-240613_ses-17_ecephys.nwb: 1 issue
+2026-12-21 20:33:52,822 [    INFO] [22/60] sub-240613/sub-240613_ses-20_ecephys.nwb: 1 issue
+2026-12-21 20:33:52,931 [    INFO] [23/60] sub-240613/sub-240613_ses-5_ecephys.nwb: 1 issue
+2026-12-21 20:33:53,265 [    INFO] [24/60] sub-240613/sub-240613_ses-2_ecephys.nwb: 1 issue
+2026-12-21 20:33:53,471 [    INFO] [25/60] sub-240613/sub-240613_ses-9_ecephys.nwb: 1 issue
+2026-12-21 20:33:53,661 [    INFO] [26/60] sub-240613/sub-240613_ses-1_ecephys.nwb: 1 issue
+2026-12-21 20:33:55,903 [    INFO] [27/60] sub-240613/sub-240613_ses-8_ecephys.nwb: 1 issue
+2026-12-21 20:33:56,633 [    INFO] [28/60] sub-240613/sub-240613_ses-14_ecephys.nwb: 1 issue
+2026-12-21 20:33:57,291 [    INFO] [29/60] sub-240613/sub-240613_ses-4_ecephys.nwb: 1 issue
+2026-12-21 20:33:57,776 [    INFO] [30/60] sub-240613/sub-240613_ses-3_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,049 [    INFO] [31/60] sub-240613/sub-240613_ses-10_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,430 [    INFO] [32/60] sub-240613/sub-240613_ses-15_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,614 [    INFO] [33/60] sub-240613/sub-240613_ses-12_ecephys.nwb: 1 issue
+2026-12-21 20:33:58,977 [    INFO] [34/60] sub-240613/sub-240613_ses-19_ecephys.nwb: 1 issue
+2026-12-21 20:34:00,870 [    INFO] [35/60] sub-240613/sub-240613_ses-7_ecephys.nwb: 1 issue
+2026-12-21 20:34:01,803 [    INFO] [36/60] sub-240613/sub-240613_ses-6_ecephys.nwb: 1 issue
+2026-12-21 20:34:02,407 [    INFO] [37/60] sub-240613/sub-240613_ses-13_ecephys.nwb: 1 issue
+2026-12-21 20:34:02,794 [    INFO] [38/60] sub-240613/sub-240613_ses-11_ecephys.nwb: 1 issue
+2026-12-21 20:34:02,884 [    INFO] [39/60] sub-240613/sub-240613_ses-18_ecephys.nwb: 1 issue
+2026-12-21 20:34:03,502 [    INFO] [40/60] sub-240613/sub-240613_ses-16_ecephys.nwb: 1 issue
+2026-12-21 20:34:03,571 [    INFO] [41/60] sub-240606/sub-240606_ses-14_ecephys.nwb: 1 issue
+2026-12-21 20:34:04,067 [    INFO] [42/60] sub-240606/sub-240606_ses-8_ecephys.nwb: 1 issue
+2026-12-21 20:34:05,749 [    INFO] [43/60] sub-240606/sub-240606_ses-12_ecephys.nwb: 1 issue
+2026-12-21 20:34:06,797 [    INFO] [44/60] sub-240606/sub-240606_ses-13_ecephys.nwb: 1 issue
+2026-12-21 20:34:07,324 [    INFO] [45/60] sub-240606/sub-240606_ses-7_ecephys.nwb: 1 issue
+2026-12-21 20:34:07,620 [    INFO] [46/60] sub-240606/sub-240606_ses-5_ecephys.nwb: 1 issue
+2026-12-21 20:34:08,035 [    INFO] [47/60] sub-240606/sub-240606_ses-1_ecephys.nwb: 1 issue
+2026-12-21 20:34:08,373 [    INFO] [48/60] sub-240606/sub-240606_ses-15_ecephys.nwb: 1 issue
+2026-12-21 20:34:08,942 [    INFO] [49/60] sub-240606/sub-240606_ses-19_ecephys.nwb: 1 issue
+2026-12-21 20:34:09,243 [    INFO] [50/60] sub-240606/sub-240606_ses-3_ecephys.nwb: 1 issue
+2026-12-21 20:34:10,930 [    INFO] [51/60] sub-240606/sub-240606_ses-6_ecephys.nwb: 1 issue
+2026-12-21 20:34:11,674 [    INFO] [52/60] sub-240606/sub-240606_ses-18_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,111 [    INFO] [53/60] sub-240606/sub-240606_ses-20_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,220 [    INFO] [54/60] sub-240606/sub-240606_ses-10_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,666 [    INFO] [55/60] sub-240606/sub-240606_ses-11_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,935 [    INFO] [56/60] sub-240606/sub-240606_ses-17_ecephys.nwb: 1 issue
+2026-12-21 20:34:12,960 [    INFO] [57/60] sub-240606/sub-240606_ses-9_ecephys.nwb: 1 issue
+2026-12-21 20:34:13,147 [    INFO] [58/60] sub-240606/sub-240606_ses-2_ecephys.nwb: 1 issue
+2026-12-21 20:34:14,093 [    INFO] [59/60] sub-240606/sub-240606_ses-4_ecephys.nwb: 1 issue
+2026-12-21 20:34:14,233 [    INFO] [60/60] sub-240606/sub-240606_ses-16_ecephys.nwb: 1 issue
+2026-12-21 20:34:15,577 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 120
+By severity:
+  WARNING: 60
+  INFO: 60
+By validator:
+  dandi: 60
+  nwbinspector: 60
+By standard:
+  DANDI-LAYOUT: 60
+  N/A: 60
+2026-12-21 20:34:15,578 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.33.18Z-3999.log
+2026-12-21 20:34:16,348 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.34.16Z-18602.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
